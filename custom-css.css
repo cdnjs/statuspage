@@ -194,8 +194,37 @@ body.status .layout-content.status .date.border-color {
 /*******************
  * Custom masthead *
  *******************/
-.custom-masthead {
-    text-align: center;
+.masthead-container .masthead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+@media (max-width: 768px) {
+  .masthead-container .masthead {
+    flex-direction: column;
+  }
+}
+
+.masthead-container .masthead .logo-container {
+  float: none !important;
+  width: 10rem;
+  max-width: 100% !important;
+  flex-shrink: 1;
+}
+
+.masthead-container .masthead .logo-container a {
+  display: block;
+}
+
+.masthead-container .masthead .logo-container a svg {
+  width: 100%;
+  height: auto;
+}
+
+.masthead-container .masthead .updates-dropdown-container {
+  float: none !important;
 }
 
 /**********
